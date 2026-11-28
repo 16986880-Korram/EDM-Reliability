@@ -1,0 +1,56 @@
+{
+  "entries": [
+    {
+      "bytes": 3515,
+      "frozen_at_utc": "2026-11-20T14:37:50.588401+00:00",
+      "relative_path": "05_config/FROZEN_model_config.json",
+      "role": "frozen_model_config",
+      "selected_model": "random_forest",
+      "sha256": "4b4d19b3b40c5aa360c8d535dbfa0b322bb5d27158e63efc0d1324b0d0fd4366"
+    },
+    {
+      "bytes": 1140143,
+      "frozen_at_utc": "2026-11-20T14:37:50.591246+00:00",
+      "model": "hist_gradient_boosting",
+      "relative_path": "06_results/models/hist_gradient_boosting_frozen.joblib",
+      "role": "frozen_model_hist_gradient_boosting",
+      "sha256": "831a259b7ae12dcf752d9451a9c071198a9fd72f9328c1a390fea0ff47e18115"
+    },
+    {
+      "bytes": 1209950,
+      "frozen_at_utc": "2026-11-20T14:37:50.592992+00:00",
+      "model": "lightgbm",
+      "relative_path": "06_results/models/lightgbm_frozen.joblib",
+      "role": "frozen_model_lightgbm",
+      "sha256": "f19e23f27a19059ab40633dd09c66eb159fe0695c872b8fbf81b33401785577d"
+    },
+    {
+      "bytes": 2113412191,
+      "frozen_at_utc": "2026-11-20T14:37:51.581455+00:00",
+      "model": "random_forest",
+      "relative_path": "06_results/models/random_forest_frozen.joblib",
+      "role": "frozen_model_random_forest",
+      "sha256": "7cb779902bba2c202094fdbf82e0b32a0f8a681be336eb5cd70cafaa34efc064"
+    },
+    {
+      "bytes": 4334,
+      "frozen_at_utc": "2026-11-20T14:37:51.581746+00:00",
+      "model": "ridge",
+      "relative_path": "06_results/models/ridge_frozen.joblib",
+      "role": "frozen_model_ridge",
+      "sha256": "2086c7cc16cbee5f719418ea1b5057d0ce08b8222734ff29536b30dd6a1fa300"
+    },
+    {
+      "bytes": 3474746,
+      "frozen_at_utc": "2026-11-20T14:37:51.583750+00:00",
+      "model": "xgboost",
+      "relative_path": "06_results/models/xgboost_frozen.joblib",
+      "role": "frozen_model_xgboost",
+      "sha256": "3bdf03dee716b14454ad800f045d21bd862b02e4a182d00cf5f93b933d38d21a"
+    }
+  ],
+  "lock_name": "frozen_model_artifacts",
+  "metadata": {
+    "rule": "Model family, features and hyperparameters frozen using 2024 development data before 2025 test is loaded."
+  }
+}
