@@ -1,0 +1,66 @@
+project:
+  name: EDM-Reliability
+  approved_title: 'Reliable and Transferable Machine Learning for Storm-Overflow Duration
+    Modelling: Temporal Generalisation, Cross-Operator Transfer and Rainfall-Conditioned
+    Anomaly Detection using England''s Event-Level EDM Data'
+  development_year: 2024
+  locked_test_year: 2025
+  timezone: UTC
+paths:
+  raw_detailed: 01_raw/edm_detailed
+  raw_annual: 01_raw/edm_annual
+  raw_hydrology: 01_raw/hydrology
+  interim: 02_interim
+  processed: 03_processed
+  results: 06_results
+  manifests: 08_manifests
+  logs: 09_logs
+features:
+  rainfall_windows_hours:
+  - 1
+  - 3
+  - 6
+  - 12
+  - 24
+  - 48
+  rainfall_max_gap_minutes: 45
+  rainfall_min_completeness: 0.75
+  nearest_station_candidates: 5
+  primary_max_station_distance_km: 20
+  sensitivity_station_distances_km:
+  - 5
+  - 10
+  - 20
+  - 30
+  - 50
+  dry_threshold_mm: 0.1
+  max_dry_lookback_hours: 168
+quality:
+  min_duration_minutes: 0.25
+  flag_long_duration_hours: 168
+  drop_nonpositive_duration: true
+  exclude_missing_target: true
+splitting:
+  calibration_fraction: 0.2
+  validation_fraction: 0.2
+  random_seed: 2026
+  min_site_events_for_history: 2
+modelling:
+  target: duration_minutes
+  target_transform: log1p
+  tune_metric: neg_mean_absolute_error
+  group_cv_splits: 3
+  n_jobs: -1
+  random_seed: 2026
+  prediction_interval_alpha: 0.1
+  bootstrap_replicates: 1000
+  max_tuning_candidates_per_model: 6
+  max_cross_operator_candidates_per_model: 2
+interpretation:
+  anomaly_label: statistically atypical rainfall-duration relationship
+  prohibited_claims:
+  - regulatory breach
+  - illegal discharge
+  - pollution load
+  - sewage volume
+  - causal attribution

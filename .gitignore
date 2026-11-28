@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+secrets*
+
+# OS / editor metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+Thumbs.db
+.idea/
+.vscode/
+*~
+*.swp
+
+# Raw / intermediate research data (download via official sources)
+01_raw/edm_detailed/
+01_raw/edm_annual/
+01_raw/hydrology/
+01_raw/midas_fallback/
+01_raw/_source_metadata/
+02_interim/
+03_processed/
+09_logs/
+
+# Live pipeline outputs; executed dissertation evidence is under evidence/
+06_results/
+07_reports/
+11_artifact/
+12_notebooks/
+
+# Large model/prediction artefacts
+*.joblib
+*.pkl
+*_predictions.csv
+*cqr_2025_intervals.csv
+*statistically_atypical_rainfall_duration_relationships.csv
+
+# Archives and temporary files
+*.zip
+*.tar
+*.gz
+*.tmp
+*.bak
+*.log

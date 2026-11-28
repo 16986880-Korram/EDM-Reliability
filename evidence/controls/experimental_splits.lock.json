@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "bytes": 694525894,
+      "frozen_at_utc": "2026-11-19T04:37:45.663912+00:00",
+      "max_event_start": "2024-04-30 15:32:47+00:00",
+      "min_event_start": "2024-01-01 00:00:00+00:00",
+      "relative_path": "03_processed/splits/train_2024.csv",
+      "role": "train",
+      "rows": 745945,
+      "sha256": "e55c5c7f90647a8c9aae2be33f334d509fcb267afc3b6be4a9c584d69e8bd137",
+      "unique_events": 745945,
+      "year": 2024
+    },
+    {
+      "bytes": 235164311,
+      "frozen_at_utc": "2026-11-19T04:37:50.466551+00:00",
+      "max_event_start": "2024-10-08 03:23:30+00:00",
+      "min_event_start": "2024-04-30 15:33:00+00:00",
+      "relative_path": "03_processed/splits/validation_2024.csv",
+      "role": "validation",
+      "rows": 248649,
+      "sha256": "b9bfd76b460f2336dc3baea57da7a86420c288133363742598353a307c406381",
+      "unique_events": 248649,
+      "year": 2024
+    },
+    {
+      "bytes": 234006679,
+      "frozen_at_utc": "2026-11-19T04:37:55.202983+00:00",
+      "max_event_start": "2024-12-31 23:59:59+00:00",
+      "min_event_start": "2024-10-08 03:24:01+00:00",
+      "relative_path": "03_processed/splits/calibration_2024.csv",
+      "role": "calibration",
+      "rows": 248649,
+      "sha256": "867711d396175e7d6152968fd0cbf7f21964915f5f01af171e673e778953a6fa",
+      "unique_events": 248649,
+      "year": 2024
+    },
+    {
+      "bytes": 562003402,
+      "frozen_at_utc": "2026-11-19T04:38:06.880344+00:00",
+      "max_event_start": "2025-12-31 23:57:32+00:00",
+      "min_event_start": "2025-01-01 00:00:00+00:00",
+      "relative_path": "03_processed/splits/LOCKED_test_2025.csv",
+      "role": "locked_temporal_test",
+      "rows": 599740,
+      "sha256": "812d2832e503d563bcaaf2bb86a1a9596a19b688892e1169c5cb9ebd50c3c343",
+      "unique_events": 599740,
+      "year": 2025
+    }
+  ],
+  "lock_name": "experimental_splits",
+  "metadata": {
+    "calibration_fraction": 0.2,
+    "method": "chronological 2024 train/validation/calibration; untouched 2025 final temporal test",
+    "validation_fraction": 0.2
+  }
+}

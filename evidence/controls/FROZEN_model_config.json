@@ -1,0 +1,124 @@
+{
+  "feature_group": "full",
+  "feature_hash": "f43c6dce2f282b04170d061fa5fd9b5b97ab132ba3a7ffa00d5496e80380c95f",
+  "features": [
+    "rain_mm_1h",
+    "rain_mm_3h",
+    "rain_mm_6h",
+    "rain_mm_12h",
+    "rain_mm_24h",
+    "rain_mm_48h",
+    "rain_peak_15m_mm",
+    "antecedent_dry_hours",
+    "rain_recent_trend",
+    "station_distance_km",
+    "rain_coverage_48h",
+    "month_sin",
+    "month_cos",
+    "doy_sin",
+    "doy_cos",
+    "hour_sin",
+    "hour_cos",
+    "is_weekend",
+    "lag1_duration_minutes",
+    "days_since_prev_event",
+    "site_event_count_before",
+    "site_prior_median_duration",
+    "site_prior_mean_duration",
+    "prior_year_spill_count",
+    "prior_year_total_duration_hours",
+    "prior_year_operability_percent"
+  ],
+  "frozen_model_files": {
+    "hist_gradient_boosting": "06_results/models/hist_gradient_boosting_frozen.joblib",
+    "lightgbm": "06_results/models/lightgbm_frozen.joblib",
+    "random_forest": "06_results/models/random_forest_frozen.joblib",
+    "ridge": "06_results/models/ridge_frozen.joblib",
+    "xgboost": "06_results/models/xgboost_frozen.joblib"
+  },
+  "models": {
+    "hist_gradient_boosting": {
+      "cv_group_mae": 108.12792755916529,
+      "params": {
+        "model__l2_regularization": 1.0,
+        "model__learning_rate": 0.07,
+        "model__max_iter": 300,
+        "model__max_leaf_nodes": 31
+      },
+      "validation_metrics": {
+        "mae": 88.37760265351764,
+        "median_ae": 11.103606945990135,
+        "n": 248649,
+        "r2": 0.06767882042733164,
+        "rmse": 591.0413675186466
+      }
+    },
+    "lightgbm": {
+      "cv_group_mae": 107.84017757525665,
+      "params": {
+        "model__colsample_bytree": 0.8,
+        "model__learning_rate": 0.07,
+        "model__n_estimators": 400,
+        "model__num_leaves": 31,
+        "model__subsample": 0.8
+      },
+      "validation_metrics": {
+        "mae": 96.82550543568227,
+        "median_ae": 11.273835927661832,
+        "n": 248649,
+        "r2": 0.052337089522895064,
+        "rmse": 595.8844402919524
+      }
+    },
+    "random_forest": {
+      "cv_group_mae": 108.25807031776704,
+      "params": {
+        "model__max_depth": null,
+        "model__max_features": 0.8,
+        "model__min_samples_leaf": 10,
+        "model__n_estimators": 300
+      },
+      "validation_metrics": {
+        "mae": 81.57805477961247,
+        "median_ae": 10.519806924805742,
+        "n": 248649,
+        "r2": 0.061878583857596925,
+        "rmse": 592.8770355421995
+      }
+    },
+    "ridge": {
+      "cv_group_mae": 211817920.9641106,
+      "params": {
+        "model__alpha": 100.0
+      },
+      "validation_metrics": {
+        "mae": 1594106905.5256073,
+        "median_ae": 14.615430617714743,
+        "n": 248649,
+        "r2": -4.397538052038463e+16,
+        "rmse": 128363014193.27722
+      }
+    },
+    "xgboost": {
+      "cv_group_mae": 107.2290969235042,
+      "params": {
+        "model__colsample_bytree": 0.8,
+        "model__learning_rate": 0.07,
+        "model__max_depth": 7,
+        "model__n_estimators": 400,
+        "model__subsample": 0.8
+      },
+      "validation_metrics": {
+        "mae": 97.32557825161695,
+        "median_ae": 12.279364604419287,
+        "n": 248649,
+        "r2": 0.08835683757996815,
+        "rmse": 584.4502422677557
+      }
+    }
+  },
+  "random_seed": 2026,
+  "selected_model": "random_forest",
+  "selection_rule": "lowest 2024 chronological validation MAE after site-grouped CV tuning; 2025 not inspected",
+  "target_transform": "log1p"
+}

@@ -1,0 +1,31 @@
+operator,failure_type,events,median_abs_error_min,median_interval_width
+Anglian Water,longer_than_calibrated_interval,1044,101.67493615718905,41.74001651302931
+Anglian Water,shorter_than_calibrated_interval,1192,12.573458007123278,125.40156460403618
+Anglian Water,within_interval,25833,3.654216904436293,63.1451403648921
+Dwr Cymru Welsh Water,longer_than_calibrated_interval,175,590.022643806309,307.64359671087925
+Dwr Cymru Welsh Water,shorter_than_calibrated_interval,132,60.75903060768831,792.2971947196831
+Dwr Cymru Welsh Water,within_interval,3684,17.029741307569857,254.3868182938001
+Northumbrian Water,longer_than_calibrated_interval,739,258.23721465283063,115.09947117390897
+Northumbrian Water,shorter_than_calibrated_interval,2294,15.176157741879939,195.14332187188575
+Northumbrian Water,within_interval,18132,5.5671410066565725,147.3302310733808
+Severn Trent Water,longer_than_calibrated_interval,4122,472.53952888591465,225.25473252957352
+Severn Trent Water,shorter_than_calibrated_interval,4268,19.323757871907866,208.5689744375244
+Severn Trent Water,within_interval,68403,11.242066878449169,212.72382615427185
+South West Water,longer_than_calibrated_interval,8009,76.74309397259464,39.63989995063783
+South West Water,shorter_than_calibrated_interval,8597,8.940913636463808,103.20897441035964
+South West Water,within_interval,141662,2.222241853078412,50.22599038581462
+Southern Water,longer_than_calibrated_interval,1435,35.459742183114415,15.571899484538864
+Southern Water,shorter_than_calibrated_interval,1690,8.277212200610997,94.5636523228886
+Southern Water,within_interval,33674,3.861833021525409,117.13931108640932
+Thames Water,longer_than_calibrated_interval,528,2598.574709163065,1447.5468559264136
+Thames Water,shorter_than_calibrated_interval,57,48.801538605067584,643.7956037150474
+Thames Water,within_interval,8195,49.08792436434376,827.6632784687503
+United Utilities,longer_than_calibrated_interval,6298,329.7558939124737,161.97123961136526
+United Utilities,shorter_than_calibrated_interval,7114,19.13587875624681,224.0818127046758
+United Utilities,within_interval,120751,10.410633275288099,205.48794548540792
+Wessex Water,longer_than_calibrated_interval,2739,2.732960903923391,2.8243092480854854
+Wessex Water,shorter_than_calibrated_interval,11212,1.543471530967933,1.9301543842089668
+Wessex Water,within_interval,65597,0.3452246914137109,2.455008844870818
+Yorkshire Water,longer_than_calibrated_interval,2489,397.79495731266013,183.00515478487023
+Yorkshire Water,shorter_than_calibrated_interval,2211,20.879180914412036,281.4422932528611
+Yorkshire Water,within_interval,47464,11.600836648114651,218.4450888837545
